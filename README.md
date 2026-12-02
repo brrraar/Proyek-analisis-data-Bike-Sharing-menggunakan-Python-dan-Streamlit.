@@ -28,8 +28,6 @@ Based on the analysis, several key findings were identified:
 - **Weather and Bike Rentals:** Clear weather recorded the highest average daily rentals at **4,846.62**, followed by misty or cloudy conditions at **4,022.01**.
 - **Lowest Average Rentals:** Light rain or snow conditions recorded the lowest average daily rentals at **1,803.29**.
 
-These findings can help bike-sharing operators anticipate seasonal demand and adjust bike availability based on weather conditions.
-
 ## Analysis Process
 
 The project consists of the following stages:
